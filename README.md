@@ -82,7 +82,7 @@ nexus-health-intelligence/
 11. **Data Security & Governance** — 2 คอลัมน์ + Security Score 82/100
 12. **CTA band** — เรียกร้องให้ปรึกษาโครงการ
 13. **Pricing** — 4 แพ็กเกจ
-14. **Contact** — Email / Line / โทรศัพท์ + ปุ่ม CTA
+14. **Contact** — Email + ปุ่ม CTA
 15. **Footer**
 
 ---
@@ -154,8 +154,6 @@ nexus-health-intelligence/
 ## 📞 ติดต่อ
 
 - **Email:** noaanoaa212224@gmail.com
-- **Line:** kewthanapol
-- **โทรศัพท์:** 095-907-5564
 
 ---
 
